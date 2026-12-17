@@ -164,7 +164,7 @@ Set `PORT=80` in the settings file. In `/etc/systemd/system/glovebox.service`, u
 
 ## Getting a release
 
-Each version's zip is in the repo's [`releases/`](releases/) folder (github.com/smermelstein89/Glovebox → `releases`), and each version is tagged (`v1.1.0`, …). Download `glovebox-web-vX.Y.Z.zip`; that zip is what the installer and updater use. The source code is on the `main` branch.
+Each version's zip is in the repo's [`releases/`](releases/) folder (github.com/smermelstein89/Glovebox → `releases`). Download `glovebox-web-vX.Y.Z.zip`; that zip is what the installer and updater use. The source code is on the `main` branch.
 
 ---
 

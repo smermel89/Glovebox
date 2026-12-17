@@ -12,4 +12,4 @@ Download the newest zip here, copy it into the Glovebox container, then:
 | [v1.0.1](glovebox-web-v1.0.1.zip) | 2026-12-11 | Installer fix for containers whose PATH lacks /usr/local/bin; resumes a stopped install. |
 | [v1.0.0](glovebox-web-v1.0.0.zip) | 2026-11-29 | First release. |
 
-Each version is also a git tag (`v1.1.0`, …). Full notes: [LOG.md](../LOG.md#changes).
+Full notes for every version: [LOG.md](../LOG.md#changes).
